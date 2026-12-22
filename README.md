@@ -18,7 +18,7 @@ My favorite project so far is Zoo web.
 
 You can find me on Instagram.
 
-Fun Facts:
+### Fun Facts:
 - I have a cat
 - Tiramisu > everything else
 - Venom is my favorite movie
