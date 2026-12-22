@@ -15,7 +15,7 @@ My favorite project so far is [Zoo web](https://github.com/tesalonikaayudya/Zoo-
 You can find me on [Instagram](https://www.instagram.com/tslncla).
 
 **Fun Facts:**
-- [I have a cat]
-- [Tiramisu > everything else]
-- [Venom is my favorite movie.]
-- **Hobbies:** [music, singing, basketball, building things]
+- I have a cat
+- Tiramisu > everything else
+- Venom is my favorite movie
+- **Hobbies:** music, singing, basketball, building things
