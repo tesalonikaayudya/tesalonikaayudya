@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hey there! 🙋‍♀️
 
-<!--
-**tesalonikaayudya/tesalonikaayudya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm [Tesalonika Laras Ayudya](https://www.linkedin.com/in/tesalonika-laras-ayudya-112207248), an information systems student based in Indonesia.
 
-Here are some ideas to get you started:
+I'm curious about the stories behind data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+When something makes me curious, I like to dig in and figure out how it works.
+
+I'm still building my collection of projects, one repo at a time, but privately.. it's probably more than 50 at this point.
+
+I'm currently learning a few languages, mostly Java, Python, and SQL, JavaScript, PHP and i'm still exploring more. My favorite tools are [VS Code, Figma, VS, XAMPP].
+
+My favorite project so far is [Zoo web](https://github.com/tesalonikaayudya/Zoo-web).
+
+You can find me on [Instagram](https://www.instagram.com/tslncla).
+
+**Fun Facts:**
+- [I have a cat]
+- [Tiramisu > everything else]
+- [Venom is my favorite movie.]
+- **Hobbies:** [music, singing, basketball, building things]
