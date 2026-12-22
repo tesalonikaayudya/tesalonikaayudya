@@ -8,7 +8,7 @@ When something makes me curious, I like to dig in and figure out how it works.
 
 I'm still building my collection of projects, one repo at a time, but privately.. it's probably more than 50 at this point.
 
-I'm currently learning a few languages, mostly Java, Python, and SQL, JavaScript, PHP and i'm still exploring more. My favorite tools are [VS Code, Figma, VS, XAMPP].
+I'm currently learning a few languages, mostly Java, Python, and SQL, JavaScript, PHP and i'm still exploring more. My favorite tools are VS Code, Figma, VS, XAMPP.
 
 My favorite project so far is [Zoo web](https://github.com/tesalonikaayudya/Zoo-web).
 
