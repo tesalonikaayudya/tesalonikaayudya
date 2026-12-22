@@ -1,6 +1,6 @@
-
-![header](https://capsule-render.vercel.app/api?type=checkered&color=0:050B16,50:0B2545,100:123E63&height=230&section=header&text=Hi,%20I%27m%20Tesa!&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Information%20Systems%20Student%20%7C%20Front-End%20Developer&descSize=15&descAlignY=60&descColor=90E0EF&animation=twinkling)
-
+<div align="center">
+  <img src="./assets/pixel-universe-banner.svg" width="100%">
+</div>
 
 ### Hey there! 🙋‍♀️
 
@@ -12,7 +12,7 @@ When something makes me curious, I like to dig in and figure out how it works.
 
 I'm still building my collection of projects, one repo at a time, but privately.. it's probably more than 50 at this point.
 
-I'm currently learning a few languages, mostly Java, Python, SQL, JavaScript, PHP and i'm still exploring more. My favorite tools are VS Code, Figma, VS, XAMPP.
+I'm currently deepening my skills in web development and databases, while exploring how they connect to data analysis.
 
 My favorite project so far is Zoo web.
 
