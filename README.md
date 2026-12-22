@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,27&height=240&section=header&text=Hi%2C%20I'm%20Tesalonika&fontSize=60&fontColor=fff&animation=fadeIn&desc=Curious%20about%20the%20stories%20behind%20data&descAlignY=70&descAlign=50" />
-</p>
+
+![header](https://capsule-render.vercel.app/api?type=checkered&color=0:050B16,50:0B2545,100:123E63&height=230&section=header&text=Hi,%20I%27m%20Tesa!&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Information%20Systems%20Student%20%7C%20Front-End%20Developer&descSize=15&descAlignY=60&descColor=90E0EF&animation=twinkling)
 
 
 ### Hey there! 🙋‍♀️
@@ -24,3 +23,22 @@ Fun Facts:
 - Tiramisu > everything else
 - Venom is my favorite movie
 - Hobbies: music, singing, basketball, building things
+
+### 💻 Core Tech Stacks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,js,php" />
+</p>
+
+### 🧰 Other Tech Stacks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,git,github" />
+</p>
+
+### 🛠️ Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,figma" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=apache&logoColor=white" />
+</p>
