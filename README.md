@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0077B6&height=250&section=header&text=Halo%2C%20Saya%20Tesalonika&fontSize=60&fontColor=fff&animation=fadeIn&desc=Mahasiswa%20Sistem%20Informasi%20%7C%20Indonesia&descAlignY=70" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=6A4C93&height=250&section=header&text=Halo%2C%20Saya%20Tesalonika&fontSize=60&fontColor=fff&animation=scaleIn&desc=Suka%20membangun%20sesuatu%2C%20satu%20repositori%20dalam%20satu%20waktu&descAlignY=70" />
 </p>
 
 ### Hey there! 🙋‍♀️
