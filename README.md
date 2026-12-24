@@ -22,7 +22,7 @@ You can find me on [tslncla](https://www.instagram.com/tslncla).
 - I have a cat
 - Tiramisu > everything else
 - Venom is my favorite movie
-- ### Hobbies: music, singing, basketball, building things
+- **Hobbies:** music, singing, basketball, building things
 
 ### 💻 Languages I'm Learning
 
