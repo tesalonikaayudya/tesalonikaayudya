@@ -33,7 +33,7 @@ You can find me on [tslncla](https://www.instagram.com/tslncla).
 ### 🧰 Other Tech Stacks
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,laravel,bootstrap,git,github" />
   <img src="https://img.shields.io/badge/Pascal-1E3A8A?style=for-the-badge" />
 </p>
 
