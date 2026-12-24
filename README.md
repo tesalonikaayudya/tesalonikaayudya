@@ -4,7 +4,7 @@
 
 ### Hey there! 🙋‍♀️
 
-I'm Tesalonika Laras Ayudya, an information systems student based in Indonesia.
+I'm [Tesalonika](https://www.linkedin.com/in/tesalonika-laras-ayudya-112207248), an information systems student based in Indonesia.
 
 I'm curious about the stories behind data.
 
@@ -14,9 +14,9 @@ I'm still building my collection of projects, one repo at a time, but privately.
 
 I'm currently deepening my skills in web development and databases, while exploring how they connect to data analysis.
 
-My favorite project so far is Zoo web.
+My favorite project so far is [Project-Notes](https://github.com/tesalonikaayudya/Project-Notes)
 
-You can find me on Instagram.
+You can find me on [tslncla](https://www.instagram.com/tslncla).
 
 ### Fun Facts:
 - I have a cat
