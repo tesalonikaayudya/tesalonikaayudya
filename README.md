@@ -33,7 +33,7 @@ You can find me on [tslncla](https://www.instagram.com/tslncla).
 ### 🧰 Other Tech Stacks
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,git,github,pascal" />
 </p>
 
 ### 🛠️ Tools
