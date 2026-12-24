@@ -24,7 +24,7 @@ You can find me on [tslncla](https://www.instagram.com/tslncla).
 - Venom is my favorite movie
 - ### Hobbies: music, singing, basketball, building things
 
-### 💻 Core Tech Stacks
+### 💻 Languages I'm Learning
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,mysql,js,php" />
