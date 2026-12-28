@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/pixel-universe-banner.svg" width="100%">
+  <img src="./assets/tesa-profile.gif" width="100%" alt="Tesa Animated Profile Banner">
 </div>
 
 ### Hey there! 🙋‍♀️
