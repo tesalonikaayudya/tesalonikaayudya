@@ -153,33 +153,6 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 
 <br>
 
-## Education & Learning
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🎓 Education**
-
-Information Systems
-
-Indonesia
-
-</td>
-<td width="50%" valign="top">
-
-**📚 Currently Learning**
-
-- Web Development
-- Database Management
-- Data Analysis
-- Programming
-
-</td>
-</tr>
-</table>
-
-<br>
 
 ## Fun Facts
 
