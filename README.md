@@ -17,18 +17,12 @@
 
 ## About
 
-I'm **Tesalonika**, an Information Systems student based in Indonesia. I'm interested in web development, databases, and data analysis. I enjoy exploring new technologies, experimenting with code, and building digital projects.
-
-I'm currently developing my skills in programming and database management while exploring how technology can turn ideas into useful digital experiences.
-
-
-
-Web development, database management, data analysis, and creative digital experiences.
+I'm **Tesalonika**, an Information Systems student based in Indonesia. I'm interested in web development, databases, and data analysis. I enjoy exploring new technologies, experimenting with code, and building digital projects. I'm currently developing my skills in programming and database management while exploring how technology can turn ideas into useful digital experiences.
 
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top">
+<td width="26%" valign="top">
 
 **🎓 Studying**
 
