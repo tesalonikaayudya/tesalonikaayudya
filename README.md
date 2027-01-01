@@ -1,7 +1,7 @@
-
 <div align="center">
   <img src="./assets/header-modern.svg" width="100%" alt="Tesalonika Profile Banner">
   <br><br>
+
   <a href="https://github.com/tesalonikaayudya">
     <img src="https://img.shields.io/badge/GITHUB-PROFILE-24292F?style=for-the-badge&logo=github&logoColor=white">
   </a>
@@ -11,8 +11,11 @@
   <a href="https://www.instagram.com/tslncla">
     <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-C13584?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
-</div>
 
+  <br>
+
+  <img src="https://img.shields.io/badge/📍%20BASED%20IN-JAKARTA%20INDONESIA-30343B?style=for-the-badge">
+  
 <br>
 
 ## About
