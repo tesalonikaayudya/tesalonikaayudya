@@ -128,20 +128,22 @@ Personal applications and creative digital projects, from productivity tools to 
 
 ### Database
 
-<img src="https://skillicons.dev/icons?i=mysql,mariadb" height="55">
+<img src="https://skillicons.dev/icons?i=mysql,mariadb" height="48">
 
-<sub>database management and storage</sub>
+<sub>Database management and storage</sub>
 
 </td>
+
 <td align="center" valign="middle" width="33%">
 
 ### Design
 
-<img src="https://skillicons.dev/icons?i=figma,canva,illustrator,photoshop" height="55">
+<img src="https://skillicons.dev/icons?i=figma,illustrator,photoshop" height="48">
 
-<sub>UI/UX, graphic design and creativity</sub>
+<sub>UI/UX and graphic design</sub>
 
 </td>
+
 <td align="center" valign="middle" width="33%">
 
 ### Tools & IDE
