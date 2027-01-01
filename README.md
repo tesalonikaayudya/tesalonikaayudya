@@ -140,6 +140,8 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 ### Tools & IDE
 
 <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github" height="55">
+<br><br>
+<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white">
 
 <sub>development and version control</sub>
 
