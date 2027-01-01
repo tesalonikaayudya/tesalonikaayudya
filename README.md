@@ -128,7 +128,7 @@ Personal applications and creative digital projects, from productivity tools to 
 
 ### Database
 
-<img src="https://skillicons.dev/icons?i=mysql,mariadb" height="48">
+<img src="https://skillicons.dev/icons?i=mysql,mariadb" height="48" alt="MySQL and MariaDB">
 
 <sub>Database management and storage</sub>
 
