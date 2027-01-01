@@ -21,33 +21,37 @@ I'm **Tesalonika**, an Information Systems student based in Indonesia. I'm inter
 
 I'm currently developing my skills in programming and database management while exploring how technology can turn ideas into useful digital experiences.
 
-<table>
+
+
+Web development, database management, data analysis, and creative digital experiences.
+
+
+<table width="100%">
 <tr>
 <td width="33%" valign="top">
 
 **🎓 Studying**
 
-Information Systems, programming, databases, and information technology.
+Information Systems at Universitas Indraprasta PGRI.
 
 </td>
 <td width="33%" valign="top">
 
 **🌷 Exploring**
 
-Web development, database management, data analysis, and creative digital experiences.
+Web development, databases, and data analysis.
 
 </td>
 <td width="33%" valign="top">
 
 **🎯 Building**
 
-Personal projects and digital experiences.
-
-Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Notes) and [Project-Notes](https://github.com/tesalonikaayudya/Project-Notes).
+Personal applications and creative digital projects, from productivity tools to management systems.
 
 </td>
 </tr>
 </table>
+
 
 <br>
 
