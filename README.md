@@ -6,10 +6,8 @@
   >
 </div>
 <div align="center">
-  <img src="./assets/header-modern.svg" width="100%" alt="Tesalonika Profile Banner">
-  <br><br>
-
-  <a href="https://github.com/tesalonikaayudya">
+ 
+ <a href="https://github.com/tesalonikaayudya">
     <img src="https://img.shields.io/badge/GITHUB-PROFILE-24292F?style=for-the-badge&logo=github&logoColor=white">
   </a>
   <a href="https://www.linkedin.com/in/tesalonika-laras-ayudya-112207248">
