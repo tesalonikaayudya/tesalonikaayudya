@@ -51,32 +51,35 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 
 <br>
 
-## Featured Projects
+## ✨ Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**📝 Quick Notes**
-
-A personal note-taking web application with a clean interface, pastel colors, and interactive features.
-
-[View Repository →](https://github.com/tesalonikaayudya/Quick-Notes)
-
+<td width="50%">
+<a href="https://github.com/tesalonikaayudya/Quick-Notes">
+<img src="./assets/featured-projects/quick-notes.png" width="100%" alt="Quick Notes">
+</a>
 </td>
-<td width="50%" valign="top">
-
-**💡 Project-Notes**
-
-A personal project focused on building and exploring web-based applications.
-
-[View Repository →](https://github.com/tesalonikaayudya/Project-Notes)
-
+<td width="50%">
+<a href="https://github.com/tesalonikaayudya/klinikProject">
+<img src="./assets/featured-projects/klinik-project.png" width="100%" alt="klinikProject">
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/tesalonikaayudya/Tesalonika-Calculator">
+<img src="./assets/featured-projects/tesalonika-calculator.png" width="100%" alt="Tesalonika Calculator">
+</a>
+</td>
+<td width="50%">
+<a href="https://github.com/tesalonikaayudya/projectrumahsakit">
+<img src="./assets/featured-projects/projectrumahsakit.png" width="100%" alt="Project Rumah Sakit">
+</a>
 </td>
 </tr>
 </table>
 
-<br>
 
 ## Tech Stack
 
