@@ -154,7 +154,7 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=default&hide_border=true&langs_count=8"
     alt="Most Used Languages"
-    width="55%"
+    width="45%"
   />
 </div>
 
