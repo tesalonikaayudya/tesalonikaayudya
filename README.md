@@ -83,6 +83,7 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 
 ## 🧰 Tech Stack
 
+<div align="center">
 <table width="100%">
 <tr>
 <td align="center" valign="middle" width="33%">
@@ -115,7 +116,6 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 
 </td>
 </tr>
-
 <tr>
 <td align="center" valign="middle" width="33%">
 
@@ -146,14 +146,19 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 </td>
 </tr>
 </table>
-<br>
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=transparent&langs_count=8"
-    alt="Most Used Languages"
-  />
 </div>
 
+<br>
+
+## 📊 Most Used Languages
+
+<div align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-used-languages?username=tesalonikaayudya&theme=default"
+    alt="Most Used Languages"
+    width="70%"
+  />
+</div>
 
 
 ## Fun Facts
