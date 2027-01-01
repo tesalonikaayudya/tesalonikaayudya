@@ -81,77 +81,87 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 </table>
 
 
-## Tech Stack
+## 🧰 Tech Stack
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="33%">
+<td align="center" valign="middle" width="33%">
 
-**Languages**
+### Languages
 
-<img src="https://skillicons.dev/icons?i=java,python,js,php" height="45">
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,js,php" height="55">
 
-<sub>what I write in</sub>
+<sub>programming languages</sub>
 
 </td>
-<td align="center" width="33%">
+<td align="center" valign="middle" width="33%">
 
-**Frontend**
+### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap" height="45">
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js" height="55">
 
 <sub>interfaces and styling</sub>
 
 </td>
-<td align="center" width="33%">
+<td align="center" valign="middle" width="33%">
 
-**Backend**
+### Backend
 
-<img src="https://skillicons.dev/icons?i=laravel" height="45">
+<img src="https://skillicons.dev/icons?i=php,laravel" height="55">
+<br>
+<img src="https://img.shields.io/badge/Blade-Laravel%20Template-FF2D20?style=flat-square&logo=laravel&logoColor=white">
 
-<sub>web applications</sub>
+<sub>web applications and templating</sub>
 
 </td>
 </tr>
+
 <tr>
-<td align="center" width="33%">
+<td align="center" valign="middle" width="33%">
 
-**Database**
+### Database
 
-<img src="https://skillicons.dev/icons?i=mysql" height="45">
+<img src="https://skillicons.dev/icons?i=mysql" height="55">
 
-<sub>data management</sub>
+<sub>database management</sub>
 
 </td>
-<td align="center" width="33%">
+<td align="center" valign="middle" width="33%">
 
-**Design**
+### Design
 
-<img src="https://skillicons.dev/icons?i=figma" height="45">
+<img src="https://skillicons.dev/icons?i=figma" height="55">
 
 <sub>visuals and creativity</sub>
 
 </td>
-<td align="center" width="33%">
+<td align="center" valign="middle" width="33%">
 
-**Tools & IDE**
+### Tools & IDE
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github" height="45">
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github" height="55">
 
-<sub>building and version control</sub>
+<sub>development and version control</sub>
 
 </td>
 </tr>
 </table>
+<br>
+
+## 📊 Most Used Languages
 
 <div align="center">
-  <br>
   <a href="https://github.com/tesalonikaayudya">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=default&hide_border=true" alt="Most Used Languages">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=default&hide_border=true&langs_count=8"
+      alt="Most Used Languages"
+      height="180"
+    />
   </a>
 </div>
 
-<br>
+
+
 
 
 ## Fun Facts
