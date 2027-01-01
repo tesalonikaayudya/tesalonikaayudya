@@ -58,7 +58,7 @@ Personal applications and creative digital projects, from productivity tools to 
 
 <br>
 
-## ✨ Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
@@ -88,7 +88,7 @@ Personal applications and creative digital projects, from productivity tools to 
 </table>
 
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 <div align="center">
 <table width="100%">
