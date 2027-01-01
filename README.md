@@ -1,134 +1,206 @@
 
+<div align="center">
+  <img src="./assets/header-modern.svg" width="100%" alt="Tesalonika Profile Banner">
+  <br><br>
+  <a href="https://github.com/tesalonikaayudya">
+    <img src="https://img.shields.io/badge/GITHUB-PROFILE-24292F?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/tesalonika-laras-ayudya-112207248">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="https://www.instagram.com/tslncla">
+    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-C13584?style=for-the-badge&logo=instagram&logoColor=white">
+  </a>
+</div>
 
-\<div align="center">   \<img src="./assets/header-modern.svg" width="100%" alt="Tesalonika Profile Banner"> \</div>
+<br>
 
-# About
+## About
 
-Hi, I'm **Tesalonika**, an Information Systems student based in Indonesia.
+I'm **Tesalonika**, an Information Systems student based in Indonesia. I'm interested in web development, databases, and data analysis. I enjoy exploring new technologies, experimenting with code, and building digital projects.
 
-I'm curious about the stories behind data, technology, and how digital products work. I enjoy exploring new ideas, experimenting with code, and turning curiosity into projects.
+I'm currently developing my skills in programming and database management while exploring how technology can turn ideas into useful digital experiences.
 
-I'm currently deepening my knowledge of web development, databases, and data analysis while continuously building personal projects.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-\<table> \<tr> \<td width="33%" valign="top">
-
-### 🎓 Studying
+**🎓 Studying**
 
 Information Systems, programming, databases, and information technology.
 
-\</td> \<td width="33%" valign="top">
+</td>
+<td width="33%" valign="top">
 
-### 🔍 Exploring
+**🌷 Exploring**
 
 Web development, database management, data analysis, and creative digital experiences.
 
-\</td>
-\<td width="33%" valign="top">
+</td>
+<td width="33%" valign="top">
 
-### 🚀 Building
+**🎯 Building**
 
 Personal projects and digital experiences.
 
-My favorite projects include [Quick Notes](https://github.com/tesalonikaayudya/Quick-Notes) and [Project-Notes](https://github.com/tesalonikaayudya/Project-Notes).
+Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Notes) and [Project-Notes](https://github.com/tesalonikaayudya/Project-Notes).
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
----
+<br>
 
-# Tech Stack
+## Featured Projects
 
-\<table>
-\<tr>
-\<td align="center" width="33%">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Languages
+**📝 Quick Notes**
 
-\<img src="[https://skillicons.dev/icons?i=java,python,mysql,js,php](https://skillicons.dev/icons?i=java,python,mysql,js,php)" />
+A personal note-taking web application with a clean interface, pastel colors, and interactive features.
 
-\<sub>what I write in\</sub>
+[View Repository →](https://github.com/tesalonikaayudya/Quick-Notes)
 
-\</td>
-\<td align="center" width="33%">
+</td>
+<td width="50%" valign="top">
 
-### Frontend
+**💡 Project-Notes**
 
-\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap](https://skillicons.dev/icons?i=html,css,bootstrap)" />
+A personal project focused on building and exploring web-based applications.
 
-\<sub>interfaces and styling\</sub>
+[View Repository →](https://github.com/tesalonikaayudya/Project-Notes)
 
-\</td>
-\<td align="center" width="33%">
+</td>
+</tr>
+</table>
 
-### Backend & Database
+<br>
 
-\<img src="[https://skillicons.dev/icons?i=laravel,mysql](https://skillicons.dev/icons?i=laravel,mysql)" />
+## Tech Stack
 
-\<sub>applications and data\</sub>
+<table>
+<tr>
+<td align="center" width="33%">
 
-\</td>
-\</tr>
-\<tr>
-\<td align="center" width="33%">
+**Languages**
 
-### Design
+<img src="https://skillicons.dev/icons?i=java,python,js,php" height="45">
 
-\<img src="[https://skillicons.dev/icons?i=figma](https://skillicons.dev/icons?i=figma)" />
+<sub>what I write in</sub>
 
-\<sub>visuals and creativity\</sub>
+</td>
+<td align="center" width="33%">
 
-\</td>
-\<td align="center" width="33%">
+**Frontend**
 
-### Tools & IDE
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap" height="45">
 
-\<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,git,github](https://skillicons.dev/icons?i=vscode,visualstudio,git,github)" />
+<sub>interfaces and styling</sub>
 
-\<sub>building and version control\</sub>
+</td>
+<td align="center" width="33%">
 
-\</td>
-\<td align="center" width="33%">
+**Backend**
 
-### Other
+<img src="https://skillicons.dev/icons?i=laravel" height="45">
 
-\<img src="[https://img.shields.io/badge/Pascal-1E3A8A?style=for-the-badge](https://img.shields.io/badge/Pascal-1E3A8A?style=for-the-badge)" />
+<sub>web applications</sub>
 
-\<sub>additional programming experience\</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
 
-\</td>
-\</tr>
-\</table>
+**Database**
 
----
+<img src="https://skillicons.dev/icons?i=mysql" height="45">
 
-# GitHub Languages
+<sub>data management</sub>
 
-\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tesalonikaayudya\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most Used Languages"> \</div>
+</td>
+<td align="center" width="33%">
 
----
+**Design**
 
-# Fun Facts
+<img src="https://skillicons.dev/icons?i=figma" height="45">
 
-\<table> \<tr> \<td width="50%" valign="top">
+<sub>visuals and creativity</sub>
+
+</td>
+<td align="center" width="33%">
+
+**Tools & IDE**
+
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github" height="45">
+
+<sub>building and version control</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <br>
+  <a href="https://github.com/tesalonikaayudya">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=default&hide_border=true" alt="Most Used Languages">
+  </a>
+</div>
+
+<br>
+
+## Education & Learning
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎓 Education**
+
+Information Systems
+
+Indonesia
+
+</td>
+<td width="50%" valign="top">
+
+**📚 Currently Learning**
+
+- Web Development
+- Database Management
+- Data Analysis
+- Programming
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## Fun Facts
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 - 🐈 I have a cat.
 - 🍰 Tiramisu over everything else.
 - 🎬 Venom is my favorite movie.
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 - 🎵 Music and singing.
 - 🏀 Basketball.
 - 💻 Building things and exploring new ideas.
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
----
+<br>
 
-# Connect With Me
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/tesalonika-laras-ayudya-112207248](https://www.linkedin.com/in/tesalonika-laras-ayudya-112207248)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)">   \</a>   \<a href="[https://www.instagram.com/tslncla](https://www.instagram.com/tslncla)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)">   \</a>   \<a href="[https://github.com/tesalonikaayudya](https://github.com/tesalonikaayudya)">     \<img src="[https://img.shields.io/badge/GitHub-Visit-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit-181717?style=for-the-badge\&logo=github\&logoColor=white)">   \</a> \</p>
-
-\<div align="center">   \<sub>Code · Create · Explore · Repeat\</sub> \</div>
+<div align="center">
+  <i>Code · Create · Explore · Keep Learning ♡</i>
+</div>
