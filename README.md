@@ -6,7 +6,7 @@
   >
 </div>
 <div align="center">
- 
+<br><br> 
  <a href="https://github.com/tesalonikaayudya">
     <img src="https://img.shields.io/badge/GITHUB-PROFILE-24292F?style=for-the-badge&logo=github&logoColor=white">
   </a>
