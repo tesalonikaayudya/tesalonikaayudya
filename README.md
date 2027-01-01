@@ -58,7 +58,7 @@ Personal applications and creative digital projects, from productivity tools to 
 
 <br>
 
-##  Featured Projects
+##  Selected Works
 
 <table>
 <tr>
