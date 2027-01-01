@@ -76,7 +76,7 @@ Personal applications and creative digital projects, from productivity tools to 
 <tr>
 <td width="50%">
 <a href="https://github.com/tesalonikaayudya/Tesalonika-Calculator">
-<img src="./assets/featured-projects/tesalonika-calculator.png" width="100%" alt="Tesalonika Calculator">
+<img src="./assets/featured-projects/tesalonika-calkulator.png" width="100%" alt="Tesalonika Calculator">
 </a>
 </td>
 <td width="50%">
