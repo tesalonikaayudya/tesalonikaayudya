@@ -22,9 +22,6 @@
 
 ## About
 
-
-## About
-
 I'm **Tesalonika**, an Information Systems student based in Indonesia. I'm interested in web development, databases, and data analysis. I enjoy exploring new technologies, experimenting with code, and building digital projects. I'm currently developing my skills in programming and database management while exploring how technology can turn ideas into useful digital experiences.
 
 
