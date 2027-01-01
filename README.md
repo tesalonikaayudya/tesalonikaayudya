@@ -115,11 +115,11 @@ Personal applications and creative digital projects, from productivity tools to 
 
 ### Backend
 
-<img src="https://skillicons.dev/icons?i=php,laravel" height="55">
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,java" height="55">
 <br>
 <img src="https://img.shields.io/badge/Blade-Laravel%20Template-FF2D20?style=flat-square&logo=laravel&logoColor=white">
 
-<sub>web applications and templating</sub>
+<sub>server-side development and web applications</sub>
 
 </td>
 </tr>
@@ -128,18 +128,18 @@ Personal applications and creative digital projects, from productivity tools to 
 
 ### Database
 
-<img src="https://skillicons.dev/icons?i=mysql" height="55">
+<img src="https://skillicons.dev/icons?i=mysql,mariadb" height="55">
 
-<sub>database management</sub>
+<sub>database management and storage</sub>
 
 </td>
 <td align="center" valign="middle" width="33%">
 
 ### Design
 
-<img src="https://skillicons.dev/icons?i=figma" height="55">
+<img src="https://skillicons.dev/icons?i=figma,canva,illustrator,photoshop" height="55">
 
-<sub>visuals and creativity</sub>
+<sub>UI/UX, graphic design and creativity</sub>
 
 </td>
 <td align="center" valign="middle" width="33%">
