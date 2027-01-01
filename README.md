@@ -1,4 +1,10 @@
-
+<div align="center">
+  <img
+    src="./assets/tesaheader.svg"
+    width="100%"
+    alt="Tesalonika Laras Ayudya - Animated Profile Banner"
+  >
+</div>
 <div align="center">
   <img src="./assets/header-modern.svg" width="100%" alt="Tesalonika Profile Banner">
   <br><br>
