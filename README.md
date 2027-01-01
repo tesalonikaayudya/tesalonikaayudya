@@ -32,7 +32,9 @@ Web development, database management, data analysis, and creative digital experi
 
 **🎓 Studying**
 
-Information Systems at Universitas Indraprasta PGRI.
+**🎓 Studying**
+
+Information Systems student at Universitas Indraprasta PGRI, East Jakarta, Indonesia.
 
 </td>
 <td width="33%" valign="top">
