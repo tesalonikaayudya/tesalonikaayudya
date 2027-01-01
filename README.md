@@ -150,13 +150,11 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 
 <br>
 
-## 📊 Most Used Languages
-
 <div align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-used-languages?username=tesalonikaayudya&theme=default"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=default&hide_border=true&langs_count=8"
     alt="Most Used Languages"
-    width="70%"
+    width="75%"
   />
 </div>
 
