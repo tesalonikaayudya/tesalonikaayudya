@@ -180,8 +180,3 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 </tr>
 </table>
 
-<br>
-
-<div align="center">
-  <i>Code · Create · Explore · Keep Learning ♡</i>
-</div>
