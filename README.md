@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="./assets/header-modern.svg" width="100%" alt="Tesalonika Profile Banner">
   <br><br>
@@ -15,8 +16,12 @@
   <br>
 
   <img src="https://img.shields.io/badge/📍%20BASED%20IN-JAKARTA%20INDONESIA-30343B?style=for-the-badge">
-  
+</div>
+
 <br>
+
+## About
+
 
 ## About
 
