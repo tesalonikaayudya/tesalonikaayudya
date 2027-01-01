@@ -147,20 +147,12 @@ Currently exploring [Quick Notes](https://github.com/tesalonikaayudya/Quick-Note
 </tr>
 </table>
 <br>
-
-## 📊 Most Used Languages
-
 <div align="center">
-  <a href="https://github.com/tesalonikaayudya">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=default&hide_border=true&langs_count=8"
-      alt="Most Used Languages"
-      height="180"
-    />
-  </a>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=transparent&langs_count=8"
+    alt="Most Used Languages"
+  />
 </div>
-
-
 
 
 
