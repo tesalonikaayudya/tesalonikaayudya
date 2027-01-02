@@ -162,14 +162,14 @@ Personal applications and creative digital projects, from productivity tools to 
 
 <br>
 
+
 <div align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=default&hide_border=true&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=tesalonikaayudya&layout=compact&theme=default&hide_border=true&langs_count=12&size_weight=0.5&count_weight=0.5"
     alt="Most Used Languages"
     width="45%"
   />
 </div>
-
 
 ## Fun Facts
 
